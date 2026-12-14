@@ -176,7 +176,7 @@
     <div class="container">
       <span class="eyebrow">Specialized program</span>
       <h2>The Farm Accelerator at Aré Guḍi.</h2>
-      <p class="featured-panel-lead" style="margin-top:1rem;max-width:42em;">For European agritech ventures in regenerative agriculture, biocontrol, or IoT: validate your solution on a 50+ acre working farm in Karnataka. Anchor visibility at AGRI INTEX 2026.</p>
+      <p class="featured-panel-lead" style="margin-top:1rem;max-width:42em;">For European agritech ventures in regenerative agriculture, biocontrol, or IoT: validate your solution on a 50+ acre working farm in Karnataka.</p>
       <div style="margin-top:2rem;">
         <a href="/farm-accelerator" class="btn btn-arrow">Learn more about the Farm Accelerator</a>
       </div>
@@ -222,7 +222,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Global Launch Base. All rights reserved.</span>
+        <span>© <span data-year>2026</span> Global Launch Base. All rights reserved.</span>
         <span>Noida · Amsterdam</span>
       </div>
     </div>
@@ -241,5 +241,6 @@
   document.getElementById('glb-accept').addEventListener('click',function(){set('granted');});
   document.getElementById('glb-decline').addEventListener('click',function(){set('denied');});}catch(e){}})();
   </script>
+<script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=String(new Date().getFullYear())});</script>
 </body>
 </html>

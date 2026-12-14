@@ -14,12 +14,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Farm Accelerator at Aré Guḍi — Global Launch Base</title>
-  <meta name="description" content="A sector-specific pilot program for European agritech ventures. Validate your solution on a 50+ acre working regenerative farm in Karnataka, with anchor visibility at AGRI INTEX Coimbatore 2026." />
+  <meta name="description" content="A sector-specific pilot program for European agritech ventures. Validate your solution on a 50+ acre working regenerative farm in Karnataka." />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="canonical" href="https://globallaunchbase.com/farm-accelerator" />
   <meta property="og:title" content="The Farm Accelerator at Aré Guḍi — Global Launch Base" />
-  <meta property="og:description" content="A sector-specific pilot program for European agritech ventures. Validate your solution on a 50+ acre working regenerative farm in Karnataka, with anchor visibility at AGRI INTEX Coimbatore 2026." />
+  <meta property="og:description" content="A sector-specific pilot program for European agritech ventures. Validate your solution on a 50+ acre working regenerative farm in Karnataka." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://globallaunchbase.com/farm-accelerator" />
   <meta property="og:image" content="https://globallaunchbase.com/images/og-default.jpg" />
@@ -28,7 +28,7 @@
   <meta property="og:site_name" content="Global Launch Base" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="The Farm Accelerator at Aré Guḍi — Global Launch Base" />
-  <meta name="twitter:description" content="A sector-specific pilot program for European agritech ventures. Validate your solution on a 50+ acre working regenerative farm in Karnataka, with anchor visibility at AGRI INTEX Coimbatore 2026." />
+  <meta name="twitter:description" content="A sector-specific pilot program for European agritech ventures. Validate your solution on a 50+ acre working regenerative farm in Karnataka." />
   <meta name="twitter:image" content="https://globallaunchbase.com/images/og-default.jpg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -166,15 +166,6 @@
     </div>
   </section>
 
-  <!-- AGRI INTEX -->
-  <section class="featured-panel">
-    <div class="container">
-      <span class="eyebrow">Anchor event</span>
-      <h2>AGRI INTEX Coimbatore, July 2026.</h2>
-      <p class="featured-panel-lead" style="margin-top:1rem;max-width:42em;">Cohort members get anchor visibility and partner introductions at India's leading agritech trade event. This is where you meet distributors, research partners, and prospective customers at scale.</p>
-    </div>
-  </section>
-
   <!-- INVESTMENT + APPLICATION FORM -->
   <section id="apply">
     <div class="container">
@@ -192,7 +183,6 @@
           <ol class="readiness-steps">
             <li>A 12-week pilot window on Aré Guḍi (continuous or split across two visits).</li>
             <li>Weekly check-ins and structured data capture with our agronomy team.</li>
-            <li>Showcase participation at AGRI INTEX Coimbatore, July 2026.</li>
           </ol>
 
           <h3 class="readiness-subhead">What we commit to</h3>
@@ -323,7 +313,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Global Launch Base. All rights reserved.</span>
+        <span>© <span data-year>2026</span> Global Launch Base. All rights reserved.</span>
         <span>Noida · Amsterdam</span>
       </div>
     </div>
@@ -389,5 +379,6 @@
   document.getElementById('glb-accept').addEventListener('click',function(){set('granted');});
   document.getElementById('glb-decline').addEventListener('click',function(){set('denied');});}catch(e){}})();
   </script>
+<script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=String(new Date().getFullYear())});</script>
 </body>
 </html>
