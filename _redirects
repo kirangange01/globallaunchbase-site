@@ -8,6 +8,17 @@
 /readiness-report       /companies    301
 /readiness-report.html  /companies    301
 
+# Three pages that were not articles, taken down in December 2026
+/resources/eic-ecosystem-partner                             /resources/  301
+/resources/eic-ecosystem-partner.html                        /resources/  301
+/resources/solskin-industry-analysis-report-2025             /resources/  301
+/resources/solskin-industry-analysis-report-2025.html        /resources/  301
+/resources/end-to-end-international-launch-frameworks        /resources/  301
+/resources/end-to-end-international-launch-frameworks.html   /resources/  301
+/post/eic-ecosystem-partner                                  /resources/  301
+/post/solskin-industry-analysis-report-2025                  /resources/  301
+/post/end-to-end-international-launch-frameworks             /resources/  301
+
 # The Wix site before that. Its articles lived under /post/ and most kept their name when they moved.
 # LinkedIn posts and search results still link there. Order matters: the exact names come first.
 /post/e-commerce-marketplace-launch-choosing-between-direct-site-marketplaces-or-hybrid-for-global-ex  /resources/e-commerce-and-marketplace-launch-choosing-between-direct-site-marketplaces-or-hybrid-for-global-expansion  301
