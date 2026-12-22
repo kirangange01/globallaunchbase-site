@@ -29,9 +29,15 @@ To undo a release, open Netlify, Deploys, pick the previous one and choose "Publ
 
 ## Add an article
 1. Copy the newest file in `resources/` and give it the new name (this becomes the address).
-2. Change the title, description, canonical and `og:` lines in the head, then the heading, the
-   author, the date and the text inside `<div class="prose">`.
-3. Put pictures in `images/blog/`. Give each one `alt`, `width` and `height`.
+2. Change the title, description, canonical, `og:`, `article:published_time` and structured-data
+   (`application/ld+json`) lines in the head, then the heading, the author, the date and the text inside
+   `<div class="prose">`. The description is one full sentence of up to 155 characters.
+   Sections are `<h2>`, points below them `<h3>`; the title is not repeated in the text.
+3. Put pictures in `images/blog/`. Give each one `alt`, `width` and `height`. A photo that only decorates gets
+   `alt=""`. Use only pictures GLB made or may use.
+   A chart is not a picture: copy a `<figure class="chart">` block from
+   `resources/india-is-not-one-agritech-market-what-international-companies-need-to-know.html`.
+   `--v` is the length of a bar in per cent of the longest one. Name a source that readers can look up.
 4. In `resources/index.html`, add a line at the top of the right year under "All articles", and change
    the number of articles (it also appears in that page's intro and description, and on the home page).
 5. On the home page, "Latest insights" shows the three newest. `resources/index.html` opens with the newest one.
