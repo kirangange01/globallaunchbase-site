@@ -8,3 +8,13 @@
 # Fonts never change under the same name, so browsers may keep them
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Pictures: a month. A changed picture gets a new name
+/images/*
+  Cache-Control: public, max-age=2592000
+
+# The style sheet and the script carry a stamp in their address that changes with their content
+/site.css
+  Cache-Control: public, max-age=31536000, immutable
+/site.js
+  Cache-Control: public, max-age=31536000, immutable
