@@ -73,14 +73,10 @@
 
   /* ---------- contact form ----------
      Posts to the GLB form handler, which emails the enquiry to GLB. If that fails,
-     the visitor gets a ready-made email instead, so nothing typed is lost.
-
-     The handler was written for farm applications and has no route of its own for enquiries.
-     So the whole enquiry travels in its free-text fields, and the automatic reply it sends to farm
-     applicants goes to GLB's own mailbox, not to the visitor. */
+     the visitor gets a ready-made email instead, so nothing typed is lost. */
   var form = document.getElementById('brief');
   if (!form) return;
-  var ENDPOINT = 'https://glb-readiness-platform.vercel.app/api/apply';
+  var ENDPOINT = 'https://glb-readiness-platform.vercel.app/api/contact';
   var MAIL = 'info@globallaunchbase.com';
   var send = form.querySelector('[type=submit]');
   var failed = document.getElementById('failed');
@@ -114,20 +110,6 @@
   var KIND = { programme: 'Programme enquiry', company: 'Company enquiry', india: 'India network enquiry' };
   function asText(data) {
     return Object.keys(LABEL).filter(function (k) { return data[k]; }).map(function (k) { return LABEL[k] + ': ' + data[k]; }).join('\n');
-  }
-  function forHandler(data) {
-    var text = 'This is a website enquiry, not a farm application.\nReply to: ' + data.email + '\n\n' + asText(data);
-    return {
-      company: KIND[data.kind] + ': ' + data.org,
-      name: data.name,
-      email: MAIL,
-      website: data.website || '',
-      country: 'not asked',
-      sector: KIND[data.kind],
-      stage: 'not asked',
-      interest: text.slice(0, 2990),
-      use_case: text.slice(2990) || 'Everything is in the box above.'
-    };
   }
   function mailto(data) {
     return 'mailto:' + MAIL + '?subject=' + encodeURIComponent(KIND[data.kind]) + '&body=' + encodeURIComponent(asText(data));
@@ -168,7 +150,7 @@
     fetch(ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(forHandler(data)),
+      body: JSON.stringify(data),
       signal: stop ? stop.signal : undefined
     }).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (r) {

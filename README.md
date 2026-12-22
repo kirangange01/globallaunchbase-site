@@ -38,10 +38,9 @@ To undo a release, open Netlify, Deploys, pick the previous one and choose "Publ
 6. Add the address to `sitemap.xml`.
 
 ## Contact form
-`contact.html` posts to `/api/apply` in the `glb-readiness-platform` repository (Vercel), which emails GLB.
-That route was written for farm applications, so the email is titled "New Farm Accelerator Application" and the
-enquiry, with the address to reply to, is in the text. `/contact#company` and `/contact#india` open the form
-with that choice made.
+`contact.html` posts to `/api/contact` in the `glb-readiness-platform` repository (Vercel), which emails the
+enquiry to GLB. Who gets it is set there. If sending fails, the page offers the visitor a ready-made email.
+`/contact#company` and `/contact#india` open the form with that choice made.
 
 ## Colours
 Only the Global Launch Base navy and green, in the steps listed at the top of `site.css`, plus white.
