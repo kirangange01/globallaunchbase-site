@@ -44,8 +44,10 @@ enquiry, with the address to reply to, is in the text. `/contact#company` and `/
 with that choice made.
 
 ## Colours
-Yellow (`#FFC629`) always means India, or what GLB brings. White is the client's side.
-The name boards (Aré Guḍi, Noida, Bengaluru) follow the same rule.
+Only the Global Launch Base navy and green, in the steps listed at the top of `site.css`, plus white.
+Solid green (`#3E7559`, white lettering) always means India, or what GLB brings. White is the client's side.
+The name boards (Aré Guḍi, Noida, Bengaluru) follow the same rule. Buttons are the logo's navy (`#2E4259`),
+or light green (`#A8C4B5`) on the navy footer.
 
 The Indian-script fonts only hold the words now on the site. A new word in one of those scripts needs a new font
 file, under a new file name, because browsers keep the old one for a year.
