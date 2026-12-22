@@ -1,15 +1,51 @@
 # globallaunchbase-site
 
-Static site for **globallaunchbase.com**. Hosted on Netlify (project: `globallaunchbase`).
+Static site for **globallaunchbase.com**, hosted on Netlify (project `globallaunchbase`).
+No build step: the HTML in this repository is what visitors get.
 
-## Structure
-- Root `.html` files are the pages. No build step — edit HTML directly.
-- `resources/` holds the article library; `resources/index.html` is its listing page.
-- Internal links are extensionless (`/about`, `/resources/slug`) — Netlify resolves these to the matching `.html` file.
+## What is where
+| File | Page |
+|---|---|
+| `index.html` | Home |
+| `programmes.html` | India programmes for accelerators, agencies and clusters |
+| `companies.html` | For companies entering India |
+| `testbed.html` | Aré Guḍi farm pilots |
+| `results.html` | Programmes and companies we have worked with |
+| `resources/index.html` | Insights: chosen articles by theme, then every article by year |
+| `resources/<name>.html` | One file per article |
+| `about.html`, `contact.html`, `privacy.html`, `404.html` | |
+| `site.css` | One stylesheet for everything. Sizes and colours are at the top |
+| `site.js` | Phone menu, cookie choice, contact form |
+| `fonts/` | Anek, open-source (see `fonts/OFL.txt`) |
+| `images/site/` | Page pictures. `images/blog/` holds the article pictures |
+| `_redirects` | Old addresses and where they went |
 
-## Deploy
-Push to `main`. Once linked to the Netlify project, every push publishes.
-Until linked: drag-and-drop the folder into Netlify -> Deploys.
+Links leave out `.html` (`/about`, `/resources/name`).
 
-## Baseline
-Initial commit = the live Netlify deploy as of August 2026.
+## Publish
+Every push to `main` goes live. Work on a branch and open a pull request first: Netlify
+builds a private preview at `deploy-preview-<number>--globallaunchbase.netlify.app`.
+To undo a release, open Netlify, Deploys, pick the previous one and choose "Publish deploy".
+
+## Add an article
+1. Copy the newest file in `resources/` and give it the new name (this becomes the address).
+2. Change the title, description, canonical and `og:` lines in the head, then the heading, the
+   author, the date and the text inside `<div class="prose">`.
+3. Put pictures in `images/blog/`. Give each one `alt`, `width` and `height`.
+4. In `resources/index.html`, add a line at the top of the right year under "All articles", and change
+   the number of articles (it also appears in that page's intro and description, and on the home page).
+5. On the home page, "Latest insights" shows the three newest. `resources/index.html` opens with the newest one.
+6. Add the address to `sitemap.xml`.
+
+## Contact form
+`contact.html` posts to `/api/apply` in the `glb-readiness-platform` repository (Vercel), which emails GLB.
+That route was written for farm applications, so the email is titled "New Farm Accelerator Application" and the
+enquiry, with the address to reply to, is in the text. `/contact#company` and `/contact#india` open the form
+with that choice made.
+
+## Colours
+Yellow (`#FFC629`) always means India, or what GLB brings. White is the client's side.
+The name boards (Aré Guḍi, Noida, Bengaluru) follow the same rule.
+
+The Indian-script fonts only hold the words now on the site. A new word in one of those scripts needs a new font
+file, under a new file name, because browsers keep the old one for a year.

@@ -1,9 +1,13 @@
-# Netlify redirects — kirangange.com
-# Old Wix paths that no longer exist on the rebuilt site.
+# Old pages of globallaunchbase.com (until December 2026) and where they went
+/services               /programmes   301
+/services.html          /programmes   301
+/farm-accelerator       /testbed      301
+/farm-accelerator.html  /testbed      301
+/case-studies           /results      301
+/case-studies.html      /results      301
+/readiness-report       /companies    301
+/readiness-report.html  /companies    301
 
-/podcast        /appearances.html   301
-/podcasts       /appearances.html   301
-/appearances    /appearances.html   301
-/press          /press-kit.html     301
-/press-kit      /press-kit.html     301
-/privacy        /privacy.html       301
+# Short forms people may type
+/insights               /resources/   301
+/cookies                /privacy      301

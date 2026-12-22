@@ -1,13 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://globallaunchbase.com/</loc><lastmod>2026-06-03</lastmod><priority>1.0</priority></url>
-  <url><loc>https://globallaunchbase.com/services</loc><lastmod>2026-06-03</lastmod><priority>0.9</priority></url>
-  <url><loc>https://globallaunchbase.com/farm-accelerator</loc><lastmod>2026-06-03</lastmod><priority>0.8</priority></url>
-  <url><loc>https://globallaunchbase.com/case-studies</loc><lastmod>2026-06-03</lastmod><priority>0.8</priority></url>
-  <url><loc>https://globallaunchbase.com/about</loc><lastmod>2026-06-03</lastmod><priority>0.7</priority></url>
-  <url><loc>https://globallaunchbase.com/resources</loc><lastmod>2026-06-03</lastmod><priority>0.7</priority></url>
-  <url><loc>https://globallaunchbase.com/readiness-report</loc><lastmod>2026-06-03</lastmod><priority>0.9</priority></url>
+  <url><loc>https://globallaunchbase.com/</loc><lastmod>2026-12-22</lastmod><priority>1.0</priority></url>
+  <url><loc>https://globallaunchbase.com/programmes</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://globallaunchbase.com/companies</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://globallaunchbase.com/testbed</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://globallaunchbase.com/results</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://globallaunchbase.com/about</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://globallaunchbase.com/contact</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://globallaunchbase.com/privacy</loc><lastmod>2026-12-22</lastmod><priority>0.2</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/the-race-to-commercialise-new-food-technologies-innovation-vs-regulation</loc><lastmod>2026-12-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/can-farmers-become-part-of-the-carbon-economy</loc><lastmod>2026-12-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/europe-has-the-technology-india-has-the-agricultural-complexity-where-is-the-opportunity</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/can-european-agritech-solve-indias-smallholder-problem</loc><lastmod>2026-11-25</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/the-cold-chain-revolution-why-food-storage-is-the-next-agritech-frontier</loc><lastmod>2026-11-16</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/from-local-pilot-to-multi-state-growth-an-agritech-expansion-playbook</loc><lastmod>2026-10-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/india-is-not-one-agritech-market-what-international-companies-need-to-know</loc><lastmod>2026-10-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/from-market-research-to-market-intelligence-what-companies-are-still-getting-wrong</loc><lastmod>2026-10-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/the-economics-of-scaling-agritech-across-indian-states</loc><lastmod>2026-10-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/why-local-partnerships-matter-more-than-local-offices-in-emerging-markets</loc><lastmod>2026-09-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/can-farmer-producer-organisations-become-indias-agritech-distribution-engine</loc><lastmod>2026-09-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/indias-next-agricultural-revolution-may-be-about-data-not-machines</loc><lastmod>2026-09-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/why-european-agritech-startups-are-looking-to-india-for-their-next-growth-market</loc><lastmod>2026-08-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/why-weather-intelligence-is-becoming-critical-infrastructure-for-indian-agriculture</loc><lastmod>2026-08-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/indias-climatetech-opportunity-where-european-innovation-meets-local-scale</loc><lastmod>2026-08-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/how-bio-based-materials-can-replace-plastics-the-future-of-sustainable-manufacturing</loc><lastmod>2026-08-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/how-coastal-states-can-build-global-marine-innovation-hubs</loc><lastmod>2026-07-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/why-india-could-become-the-worlds-best-testing-ground-for-climatetech</loc><lastmod>2026-07-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/the-last-mile-problem-in-agritech-why-great-technology-still-fails-in-the-field</loc><lastmod>2026-07-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/could-tree-farming-become-indias-next-green-investment-boom</loc><lastmod>2026-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/future-proofing-agriculture-against-climate-and-geopolitical-risks</loc><lastmod>2026-06-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/open-source-agriculture-the-next-big-opportunity-for-agritech-innovation</loc><lastmod>2026-06-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/carbon-credits-vs-regenerative-agriculture-what-farmers-need-to-know</loc><lastmod>2026-06-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://globallaunchbase.com/resources/what-8-adoption-looks-like-a-reality-check-for-european-agritech-pilots-in-india</loc><lastmod>2026-06-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/how-ai-is-transforming-market-intelligence-for-international-expansion</loc><lastmod>2026-05-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://globallaunchbase.com/resources/the-distribution-partner-equation-how-foreign-innovators-should-structure-their-india-entry-economics</loc><lastmod>2026-05-19</lastmod><priority>0.5</priority></url>
   <url><loc>https://globallaunchbase.com/resources/why-conservationtech-needs-b2g-revenue-not-tokens-a-framework-for-india-market-entry</loc><lastmod>2026-05-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://globallaunchbase.com/resources/the-5-sub-sectors-of-indian-agritech-where-european-innovation-wins</loc><lastmod>2026-05-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://globallaunchbase.com/resources/agri-infrastructure-and-cold-chains-the-hidden-engine-of-farm-growth</loc><lastmod>2026-04-17</lastmod><priority>0.5</priority></url>
@@ -103,31 +130,4 @@
   <url><loc>https://globallaunchbase.com/resources/the-rise-of-ev-globally</loc><lastmod>2024-02-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://globallaunchbase.com/resources/india-s-changing-food-produce-preferences-over-time</loc><lastmod>2023-01-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://globallaunchbase.com/resources/the-tech-boom-in-africa-and-middle-east</loc><lastmod>2023-01-08</lastmod><priority>0.5</priority></url>
-
-  <url><loc>https://globallaunchbase.com/resources/the-race-to-commercialise-new-food-technologies-innovation-vs-regulation</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/can-farmers-become-part-of-the-carbon-economy</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/europe-has-the-technology-india-has-the-agricultural-complexity-where-is-the-opportunity</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/can-european-agritech-solve-indias-smallholder-problem</loc><lastmod>2026-11-25</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/the-cold-chain-revolution-why-food-storage-is-the-next-agritech-frontier</loc><lastmod>2026-11-16</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/from-local-pilot-to-multi-state-growth-an-agritech-expansion-playbook</loc><lastmod>2026-10-26</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/india-is-not-one-agritech-market-what-international-companies-need-to-know</loc><lastmod>2026-10-19</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/from-market-research-to-market-intelligence-what-companies-are-still-getting-wrong</loc><lastmod>2026-10-12</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/the-economics-of-scaling-agritech-across-indian-states</loc><lastmod>2026-10-05</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/why-local-partnerships-matter-more-than-local-offices-in-emerging-markets</loc><lastmod>2026-09-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/can-farmer-producer-organisations-become-indias-agritech-distribution-engine</loc><lastmod>2026-09-21</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/indias-next-agricultural-revolution-may-be-about-data-not-machines</loc><lastmod>2026-09-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/why-european-agritech-startups-are-looking-to-india-for-their-next-growth-market</loc><lastmod>2026-08-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/why-weather-intelligence-is-becoming-critical-infrastructure-for-indian-agriculture</loc><lastmod>2026-08-24</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/indias-climatetech-opportunity-where-european-innovation-meets-local-scale</loc><lastmod>2026-08-17</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/how-bio-based-materials-can-replace-plastics-the-future-of-sustainable-manufacturing</loc><lastmod>2026-08-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/why-india-could-become-the-worlds-best-testing-ground-for-climatetech</loc><lastmod>2026-07-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/the-last-mile-problem-in-agritech-why-great-technology-still-fails-in-the-field</loc><lastmod>2026-07-20</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/how-coastal-states-can-build-global-marine-innovation-hubs</loc><lastmod>2026-07-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/future-proofing-agriculture-against-climate-and-geopolitical-risks</loc><lastmod>2026-06-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/open-source-agriculture-the-next-big-opportunity-for-agritech-innovation</loc><lastmod>2026-06-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/carbon-credits-vs-regenerative-agriculture-what-farmers-need-to-know</loc><lastmod>2026-06-04</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/could-tree-farming-become-indias-next-green-investment-boom</loc><lastmod>2026-07-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://globallaunchbase.com/resources/the-distribution-partner-equation-how-foreign-innovators-should-structure-their-india-entry-economics</loc><lastmod>2026-05-19</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-
-  <url><loc>https://globallaunchbase.com/resources/how-ai-is-transforming-market-intelligence-for-international-expansion</loc><lastmod>2026-05-19</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 </urlset>
