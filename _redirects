@@ -8,6 +8,16 @@
 /readiness-report       /companies    301
 /readiness-report.html  /companies    301
 
+# The Wix site before that. Its articles lived under /post/ and most kept their name when they moved.
+# LinkedIn posts and search results still link there. Order matters: the exact names come first.
+/post/e-commerce-marketplace-launch-choosing-between-direct-site-marketplaces-or-hybrid-for-global-ex  /resources/e-commerce-and-marketplace-launch-choosing-between-direct-site-marketplaces-or-hybrid-for-global-expansion  301
+/post/monetizing-agricultural-waste-through-global-climate-markets6  /resources/monetizing-agricultural-waste-through-global-climate-markets  301
+/post/*                 /resources/:splat  301
+/blog                   /resources/   301
+/industries             /companies    301
+/resources/beyond-pilots-building-hybrid-ownership-innovation-labs-in-rural-area  /resources/beyond-pilots-building-hybrid-ownership-innovation-labs-in-rural-areas  301
+
 # Short forms people may type
 /insights               /resources/   301
 /cookies                /privacy      301
+/favicon.ico            /favicon.png  301
